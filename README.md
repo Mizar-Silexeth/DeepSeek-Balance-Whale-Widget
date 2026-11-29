@@ -14,7 +14,7 @@ DeepSeek Harness（DSH）Web 界面右下角的常驻余额挂件：小鲸鱼气
 
 ## 🚀 Fork 版 v0.3.0-multi-route：多平台路由感知
 
-> 本 fork（[windy-0-0/DeepSeek-Balance-Whale-Widget](https://github.com/windy-0-0/DeepSeek-Balance-Whale-Widget)）在保留全部原功能之上，把挂件从「只认 DeepSeek 官方」升级为**多平台路由感知**，并与 [dsh-model-router](https://github.com/windy-0-0/dsh-model-router) 共享同一份价格目录。
+> 本 fork（[Mizar-Silexeth/DeepSeek-Balance-Whale-Widget](https://github.com/Mizar-Silexeth/DeepSeek-Balance-Whale-Widget)）在保留全部原功能之上，把挂件从「只认 DeepSeek 官方」升级为**多平台路由感知**，并与 [dsh-model-router](https://github.com/Mizar-Silexeth/dsh-model-router) 共享同一份价格目录。
 
 ### 新增能力
 
